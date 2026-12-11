@@ -1,0 +1,9 @@
+{
+ "taken": "2026-12-11T20:00+00:00",
+ "files": {
+  "s": "clouds-2k.jpg",
+  "l": "clouds-4k.jpg"
+ },
+ "source": "NOAA/NESDIS GMGSI longwave infrared",
+ "key": "GMGSI_LW/2026/12/11/20/GLOBCOMPLIR_v3r0_blend_s202612112000000_e202612112009599_c202612112033478.nc"
+}
